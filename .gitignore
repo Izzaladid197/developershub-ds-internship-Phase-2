@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data / model artifacts
+*.pkl
+*.joblib
+data/*.csv
+data/*.txt
+data/*.zip
+
+# Streamlit
+.streamlit/secrets.toml
+
+# CatBoost training logs
+catboost_info/
